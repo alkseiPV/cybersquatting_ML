@@ -1,0 +1,2732 @@
+
+[
+  {
+    "original": "Пятёрочка",
+    "latin": "pyaterochka",
+    "slugs": [],
+    "logins": [
+      "@tspyaterochka"
+    ],
+    "inn": "9724137373"
+  },
+  {
+    "original": "Магнит",
+    "latin": "magnit",
+    "slugs": [],
+    "logins": [
+      "@magnit",
+      "@magnit_retail"
+    ],
+    "inn": "2309085638"
+  },
+  {
+    "original": "Чижик",
+    "latin": "chizhik",
+    "slugs": [],
+    "logins": [
+      "@chizhik",
+      "@chizhikmagazin"
+    ],
+    "inn": "7733379424"
+  },
+  {
+    "original": "Ростех",
+    "latin": "rosteh",
+    "slugs": [
+      "rostec"
+    ],
+    "logins": [
+      "@rostecru"
+    ],
+    "inn": "7704274402"
+  },
+  {
+    "original": "Доставкин",
+    "latin": "dostavkin",
+    "slugs": [],
+    "logins": [
+      "@dostavkin"
+    ],
+    "inn": ""
+  },
+  {
+    "original": "Альфа-Банк",
+    "latin": "alfa-bank",
+    "slugs": [
+      "alfabank",
+      "alfa"
+    ],
+    "logins": [
+      "@Alfabank",
+      "@alfabankby",
+      "@AlfaBankBusinessBot",
+      "@AlfaBank_SBP_bot",
+      "@AlfaBankBot"
+    ],
+    "inn": "7728168971"
+  },
+  {
+    "original": "Аэрофлот",
+    "latin": "aeroflot",
+    "slugs": [
+      "aeroflot"
+    ],
+    "logins": [
+      "@aeroflot_official",
+      "@aeroflot_pr"
+    ],
+    "inn": "7712040126"
+  },
+  {
+    "original": "S7 Airlines",
+    "latin": "s7 airlines",
+    "slugs": [
+      "s7airlines"
+    ],
+    "logins": [
+      "@s7airlines"
+    ],
+    "inn": "5448100656"
+  },
+  {
+    "original": "Победа",
+    "latin": "pobeda",
+    "slugs": [
+      "@pobeda"
+    ],
+    "logins": [
+      "@PobedaAirlines"
+    ],
+    "inn": "9705001313"
+  },
+  {
+    "original": "Уральские авиалинии",
+    "latin": "uralskie avialinii",
+    "slugs": [
+      "uralairlines"
+    ],
+    "logins": [
+      "@uralairlines"
+    ],
+    "inn": "6608003013"
+  },
+  {
+    "original": "Россия",
+    "latin": "russia",
+    "slugs": [
+      "russia"
+    ],
+    "logins": [
+      "@russia",
+      "@russiaairlines",
+      "@rusairlines"
+    ],
+    "inn": "7810814522"
+  },
+  {
+    "original": "Ютэйр",
+    "latin": "utair",
+    "slugs": [],
+    "logins": [
+      "@nproutair",
+      "@utair"
+    ],
+    "inn": "7204002873"
+  },
+  {
+    "original": "Nordwind Airlines",
+    "latin": "nordwind",
+    "slugs": [
+      "nordwind",
+      "nordwindairlines"
+    ],
+    "logins": [
+      "@nordwindairlines_official",
+      "@NordwindAirlinesBot"
+    ],
+    "inn": "7733646084"
+  },
+  {
+    "original": "Smartavia",
+    "latin": "smartavia",
+    "slugs": [
+      "smartavia"
+    ],
+    "logins": [
+      "@Flysmartavia",
+      "@Smartavia_flybot"
+    ],
+    "inn": "2901126323"
+  },
+  {
+    "original": "Авиакомпания Red Wings",
+    "latin": "airlines red wings",
+    "slugs": [
+      "redwings"
+    ],
+    "logins": [
+      "@flyredwings",
+      "@redwingsairlines"
+    ],
+    "inn": ""
+  },
+  {
+    "original": "Азимут",
+    "latin": "azimut",
+    "slugs": [
+      "azimut"
+    ],
+    "logins": [
+      "@azimut"
+    ],
+    "inn": "2312218415"
+  },
+  {
+    "original": "Ямал",
+    "latin": "yamal",
+    "slugs": [
+      "yamal"
+    ],
+    "logins": [
+      "@yamal_airlines",
+      "@yamalairlines",
+      "@airlinesyamal"
+    ],
+    "inn": "8901008031"
+  },
+  {
+    "original": "Аврора",
+    "latin": "avrora",
+    "slugs": [],
+    "logins": [],
+    "inn": "6501161401"
+  },
+  {
+    "original": "Nordstar",
+    "latin": "nordstar",
+    "slugs": [],
+    "logins": [
+      "@nordstar_airlines",
+      "@nordstar_airlines_bot"
+    ],
+    "inn": "8401008386"
+  },
+  {
+    "original": "Royal Flight",
+    "latin": "royal flight",
+    "slugs": [
+      "royalflight"
+    ],
+    "logins": [],
+    "inn": "1901011793"
+  },
+  {
+    "original": "Саратовские авиалинии",
+    "latin": "saratovskie avialinii",
+    "slugs": [
+      "saratovAirlines"
+    ],
+    "logins": [
+      "@saratovAirlines"
+    ],
+    "inn": "7726030449"
+  },
+  {
+    "original": "Якутия",
+    "latin": "yakutiya",
+    "slugs": [
+      "yakutiya"
+    ],
+    "logins": [],
+    "inn": "1435149030"
+  },
+  {
+    "original": "Orenair",
+    "latin": "orenair",
+    "slugs": [
+      "orenair"
+    ],
+    "logins": [],
+    "inn": "5638057840"
+  },
+  {
+    "original": "Руслайн",
+    "latin": "rusline",
+    "slugs": [
+      "rusline"
+    ],
+    "logins": [
+      "@rusline_airlines"
+    ],
+    "inn": "7713141247"
+  },
+  {
+    "original": "Wildberries",
+    "latin": "wildberries",
+    "slugs": [
+      "wildberries"
+    ],
+    "logins": [
+      "@wildberriesru_official"
+    ],
+    "inn": "7721546864"
+  },
+  {
+    "original": "Ozon",
+    "latin": "ozon",
+    "slugs": [
+      "ozon"
+    ],
+    "logins": [
+      "@ozonru"
+    ],
+    "inn": "7704217370"
+  },
+  {
+    "original": "Яндекс.Маркет",
+    "latin": "yandex.market",
+    "slugs": [
+      "yndxmarket",
+      "yandexmarket"
+    ],
+    "logins": [
+      "@yndx_market",
+      "@market_marketplace"
+    ],
+    "inn": "9704254424"
+  },
+  {
+    "original": "AliExpress Россия",
+    "latin": "aliexpress russia",
+    "slugs": [
+      "aliexpressrussia"
+    ],
+    "logins": [
+      "@alirussiapress"
+    ],
+    "inn": "7703380158"
+  },
+  {
+    "original": "Megamarket",
+    "latin": "megamarket",
+    "slugs": [
+      "megamarket",
+      "megamrkt"
+    ],
+    "logins": [
+      "@megamrkt",
+      "@megamrktpro"
+    ],
+    "inn": "9701048328"
+  },
+  {
+    "original": "Авито",
+    "latin": "avito",
+    "slugs": [
+      "avito"
+    ],
+    "logins": [
+      "@avito",
+      "@avito_b2b"
+    ],
+    "inn": "7736340111"
+  },
+  {
+    "original": "Lamoda",
+    "latin": "lamoda",
+    "slugs": [
+      "lamoda"
+    ],
+    "logins": [
+      "@lamoda_na_svyazi",
+      "@latech",
+      "@lamoda_marketplace"
+    ],
+    "inn": "7705935687"
+  },
+  {
+    "original": "Купер",
+    "latin": "kuper",
+    "slugs": [
+      "kuper"
+    ],
+    "logins": [
+      "@kuper_ru"
+    ],
+    "inn": "9724114714"
+  },
+  {
+    "original": "Золотое Яблоко",
+    "latin": "gold apple",
+    "slugs": [
+      "goldapple"
+    ],
+    "logins": [
+      "@goldapple",
+      "@GoldappleSupportBot"
+    ],
+    "inn": "7718560210"
+  },
+  {
+    "original": "Сбербанк",
+    "latin": "sberbank",
+    "slugs": [
+      "sberbank"
+    ],
+    "logins": [
+      "@sberbank",
+      "@sberbank_auto",
+      "@SberbankPaymentBot"
+    ],
+    "inn": "7707083893"
+  },
+  {
+    "original": "DNS-Shop",
+    "latin": "dns-shop",
+    "slugs": [],
+    "logins": [
+      "@dnsshop"
+    ],
+    "inn": "2540167061"
+  },
+  {
+    "original": "М.Видео",
+    "latin": "m.video",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707602010"
+  },
+  {
+    "original": "Citilink",
+    "latin": "citilink",
+    "slugs": [
+      "citilink"
+    ],
+    "logins": [
+      "@citilink_official"
+    ],
+    "inn": "7718979307"
+  },
+  {
+    "original": "Вкусвилл",
+    "latin": "vkusvill",
+    "slugs": [
+      "vkusvill"
+    ],
+    "logins": [
+      "@we_are_vkusvill",
+      "@news_vkusvill"
+    ],
+    "inn": "7734443270"
+  },
+  {
+    "original": "Самокат",
+    "latin": "samokat",
+    "slugs": [
+      "samokat"
+    ],
+    "logins": [
+      "@samokatwithlove",
+      "@samokat"
+    ],
+    "inn": "7811657720"
+  },
+  {
+    "original": "ВcеИнструменты.ru",
+    "latin": "vceinstrumenty.ru",
+    "slugs": [],
+    "logins": [],
+    "inn": "7722753969"
+  },
+  {
+    "original": "Сима-Ленд",
+    "latin": "sima-lend",
+    "slugs": [],
+    "logins": [],
+    "inn": "6679104850"
+  },
+  {
+    "original": "Аптека.ру",
+    "latin": "apteka.ru",
+    "slugs": [
+      "aptekaru"
+    ],
+    "logins": [
+      "@aptekaru_official"
+    ],
+    "inn": "7730645156"
+  },
+  {
+    "original": "Петрович",
+    "latin": "petrovich",
+    "slugs": [
+      "petrovich"
+    ],
+    "logins": [],
+    "inn": "7802348846"
+  },
+  {
+    "original": "Доставка Пятёрочки",
+    "latin": "dostavka pyaterochki",
+    "slugs": [],
+    "logins": [],
+    "inn": "5404193928"
+  },
+  {
+    "original": "Лента",
+    "latin": "lenta",
+    "slugs": [
+      "lenta"
+    ],
+    "logins": [
+      "@lentacom",
+      "@lenta"
+    ],
+    "inn": "7814148471"
+  },
+  {
+    "original": "Эльдорадо",
+    "latin": "eldorado",
+    "slugs": [],
+    "logins": [],
+    "inn": "7715641735"
+  },
+  {
+    "original": "Sunlight",
+    "latin": "sunlight",
+    "slugs": [
+      "sunlight"
+    ],
+    "logins": [
+      "@sunlight_brilliant",
+      "@sunlight_club_bot",
+      "@sunlight_official_bot"
+    ],
+    "inn": "7731316845"
+  },
+  {
+    "original": "ZdravCity",
+    "latin": "zdravcity",
+    "slugs": [
+      "zdravcity"
+    ],
+    "logins": [
+      "@zdravcity_official"
+    ],
+    "inn": "9715402032"
+  },
+  {
+    "original": "Яндекс.Драйв",
+    "latin": "yandex.drive",
+    "slugs": [
+      "yndxdrive"
+    ],
+    "logins": [
+      "@yndxdrive"
+    ],
+    "inn": "7704448440"
+  },
+  {
+    "original": "Яндекс такси",
+    "latin": "yandex taxi",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704340310"
+  },
+  {
+    "original": "Яндекс Практикум",
+    "latin": "yandex praktikum",
+    "slugs": [
+      "yndxpracticum"
+    ],
+    "logins": [
+      "@yndx_practicum"
+    ],
+    "inn": "7704282033"
+  },
+  {
+    "original": "Курьерская служба Почта 24",
+    "latin": "kurerskaya sluzhba pochta 24",
+    "slugs": [
+      "pochta24"
+    ],
+    "logins": [],
+    "inn": "9718161040"
+  },
+  {
+    "original": "Экспресс Точка Ру",
+    "latin": "express tochka ru",
+    "slugs": [
+      "expresstochkaru"
+    ],
+    "logins": [
+      "@expressru_work_bot"
+    ],
+    "inn": "7713696866"
+  },
+  {
+    "original": "City Express",
+    "latin": "city express",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728874945"
+  },
+  {
+    "original": "Anytime",
+    "latin": "anytime",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704815027"
+  },
+  {
+    "original": "Fix Price",
+    "latin": "fix price",
+    "slugs": [
+      "fixprice"
+    ],
+    "logins": [
+      "@fixprice_russia",
+      "@fixprice_pr",
+      "@fixprice"
+    ],
+    "inn": "7743462664"
+  },
+  {
+    "original": "Газпромбанк",
+    "latin": "gazprombank",
+    "slugs": [
+      "gazprombank",
+      "gpb"
+    ],
+    "logins": [
+      "@gazprombank",
+      "@gpb_investments"
+    ],
+    "inn": "7744001497"
+  },
+  {
+    "original": "Россельхозбанк",
+    "latin": "rosselhozbank",
+    "slugs": [
+      "rosselhozbank"
+    ],
+    "logins": [],
+    "inn": "7725114488"
+  },
+  {
+    "original": "Московский кредитный банк",
+    "latin": "moskovskii kreditnyi bank",
+    "slugs": [],
+    "logins": [],
+    "inn": "7734202860"
+  },
+  {
+    "original": "Совкомбанк",
+    "latin": "sovkombank",
+    "slugs": [
+      "sovkombank"
+    ],
+    "logins": [
+      "@sovkombankofficial",
+      "@sovcombanknews",
+      "@sovcomrates_msk",
+      "@sovcomb"
+    ],
+    "inn": "4401116480"
+  },
+  {
+    "original": "Азбука Вкуса",
+    "latin": "azbuka vkusa",
+    "slugs": [
+      "azbukavkusa"
+    ],
+    "logins": [
+      "@azbukavkusa"
+    ],
+    "inn": "7730157021"
+  },
+  {
+    "original": "Райффайзенбанк",
+    "latin": "raiffaizenbank",
+    "slugs": [
+      "raiffaizenbank"
+    ],
+    "logins": [],
+    "inn": "7744000302"
+  },
+  {
+    "original": "Росбанк",
+    "latin": "rosbank",
+    "slugs": [
+      "rosbank"
+    ],
+    "logins": [
+      "@Rosbank_official",
+      "@rosbankinvest",
+      "@rosbankdom_official",
+      "@RosbankAuto_official"
+    ],
+    "inn": "7730060164"
+  },
+  {
+    "original": "Росбанк Страхование",
+    "latin": "rosbank strahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7709927260"
+  },
+  {
+    "original": "Национальный расчетный депозитарий",
+    "latin": "natsionalnyi raschetnyi depozitarii",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702165310"
+  },
+  {
+    "original": "Национальный Клиринговый Центр",
+    "latin": "natsionalnyi kliringovyi tsentr",
+    "slugs": [],
+    "logins": [],
+    "inn": "7750004023"
+  },
+  {
+    "original": "Банк Открытие",
+    "latin": "bank otkrytie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706092528"
+  },
+  {
+    "original": "Банк Россия",
+    "latin": "bank rossiya",
+    "slugs": [],
+    "logins": [],
+    "inn": "7831000122"
+  },
+  {
+    "original": "Банк Санкт-Петербург",
+    "latin": "bank sankt-peterburg",
+    "slugs": [],
+    "logins": [],
+    "inn": "7831000027"
+  },
+  {
+    "original": "Ак Барс Банк",
+    "latin": "ak bars bank",
+    "slugs": [
+      "akbarsbank"
+    ],
+    "logins": [
+      "@akbars_ru"
+    ],
+    "inn": "1653001805"
+  },
+  {
+    "original": "ЮниКредит Банк",
+    "latin": "unikredit bank",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710030411"
+  },
+  {
+    "original": "Ситибанк",
+    "latin": "citybank",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710401987"
+  },
+  {
+    "original": "НОВИКОМ",
+    "latin": "novikom",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706196340"
+  },
+  {
+    "original": "Уралсиб",
+    "latin": "uralsib",
+    "slugs": [],
+    "logins": [],
+    "inn": "274062111"
+  },
+  {
+    "original": "АйСиБиСи Банк",
+    "latin": "aisibisi bank",
+    "slugs": [
+      "aisibisibank"
+    ],
+    "logins": [],
+    "inn": "7750004217"
+  },
+  {
+    "original": "Почта Банк",
+    "latin": "pochta bank",
+    "slugs": [
+      "pochtabank"
+    ],
+    "logins": [],
+    "inn": "3232005484"
+  },
+  {
+    "original": "БМ-Банк",
+    "latin": "bm-bank",
+    "slugs": [
+      "bmbank"
+    ],
+    "logins": [],
+    "inn": "7702000406"
+  },
+  {
+    "original": "МТС Банк",
+    "latin": "mts bank",
+    "slugs": [
+      "mtsbank"
+    ],
+    "logins": [
+      "@mts_bank_official"
+    ],
+    "inn": "7702045051"
+  },
+  {
+    "original": "РНКБ",
+    "latin": "rnkb",
+    "slugs": [],
+    "logins": [],
+    "inn": "7701105460"
+  },
+  {
+    "original": "ОТП Банк",
+    "latin": "otp bank",
+    "slugs": [
+      "otpbank"
+    ],
+    "logins": [
+      "@otpbanknews"
+    ],
+    "inn": "7708001614"
+  },
+  {
+    "original": "Драйв Клик Банк",
+    "latin": "drive click bank",
+    "slugs": [],
+    "logins": [],
+    "inn": "6452010742"
+  },
+  {
+    "original": "ТКБ Банк",
+    "latin": "tkb bank",
+    "slugs": [],
+    "logins": [],
+    "inn": "7709129705"
+  },
+  {
+    "original": "Клиника Фомина",
+    "latin": "klinika fomina",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707421260"
+  },
+  {
+    "original": "Клиника Санитас",
+    "latin": "klinika sanitas",
+    "slugs": [],
+    "logins": [],
+    "inn": "5446109269"
+  },
+  {
+    "original": "Клиника Вива",
+    "latin": "klinika viva",
+    "slugs": [],
+    "logins": [],
+    "inn": "7721775286"
+  },
+  {
+    "original": "Клиника ЕМС",
+    "latin": "klinika ems",
+    "slugs": [],
+    "logins": [],
+    "inn": "7826131761"
+  },
+  {
+    "original": "Citylink",
+    "latin": "citylink",
+    "slugs": [],
+    "logins": [],
+    "inn": "7718979307"
+  },
+  {
+    "original": "Ростелеком",
+    "latin": "rostelekom",
+    "slugs": [
+      "rostelekom"
+    ],
+    "logins": [
+      "@rostelecomofficial"
+    ],
+    "inn": "7707049388"
+  },
+  {
+    "original": "Мегафон",
+    "latin": "megafon",
+    "slugs": [
+      "megafon"
+    ],
+    "logins": [
+      "@megafon_online"
+    ],
+    "inn": "7825695758"
+  },
+  {
+    "original": "Вымпелком",
+    "latin": "vympelkom",
+    "slugs": [],
+    "logins": [],
+    "inn": "7713076301"
+  },
+  {
+    "original": "Транстелеком",
+    "latin": "transtelekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "7709219099"
+  },
+  {
+    "original": "Эр-Телеком Холдинг",
+    "latin": "er-telekom holding",
+    "slugs": [],
+    "logins": [],
+    "inn": "5902202276"
+  },
+  {
+    "original": "Связьтранснефть",
+    "latin": "svyaztransneft'",
+    "slugs": [],
+    "logins": [],
+    "inn": "7723011906"
+  },
+  {
+    "original": "Триколор ТВ",
+    "latin": "trikolor tv",
+    "slugs": [],
+    "logins": [],
+    "inn": "7733547365"
+  },
+  {
+    "original": "Межрегиональный транзиттелеком",
+    "latin": "mezhregionalnyi tranzittelekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705017253"
+  },
+  {
+    "original": "Уфанет",
+    "latin": "ufanet",
+    "slugs": [],
+    "logins": [],
+    "inn": "278109628"
+  },
+  {
+    "original": "Таттелеком",
+    "latin": "tattelekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "1681000024"
+  },
+  {
+    "original": "Оранж Бизнес Сервисез",
+    "latin": "oranzh biznes servisez",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710456087"
+  },
+  {
+    "original": "Газпром Телеком",
+    "latin": "gazprom telekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728840569"
+  },
+  {
+    "original": "Башинформсвязь",
+    "latin": "bashinformsvyaz",
+    "slugs": [],
+    "logins": [],
+    "inn": "274018377"
+  },
+  {
+    "original": "АТС Смольного",
+    "latin": "ats smolnogo",
+    "slugs": [],
+    "logins": [],
+    "inn": "7825444176"
+  },
+  {
+    "original": "Северен Телеком",
+    "latin": "severen telekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "7816181675"
+  },
+  {
+    "original": "МаксимаТелеком",
+    "latin": "maksimatelekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "7703534295"
+  },
+  {
+    "original": "Авантел",
+    "latin": "avantel",
+    "slugs": [],
+    "logins": [],
+    "inn": "5408185212"
+  },
+  {
+    "original": "Орион",
+    "latin": "orion",
+    "slugs": [],
+    "logins": [],
+    "inn": "9702071908"
+  },
+  {
+    "original": "Вайнах Телеком",
+    "latin": "vainah telekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "2005503932"
+  },
+  {
+    "original": "Вест Колл",
+    "latin": "vest koll",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702388235"
+  },
+  {
+    "original": "МУС Энергетики",
+    "latin": "mus energetiki",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705039240"
+  },
+  {
+    "original": "Seven Sky",
+    "latin": "seven sky",
+    "slugs": [],
+    "logins": [],
+    "inn": "7736196490"
+  },
+  {
+    "original": "MaxPrice",
+    "latin": "maxprice",
+    "slugs": [],
+    "logins": [],
+    "inn": "7716737260"
+  },
+  {
+    "original": "Top-Shop",
+    "latin": "top-shop",
+    "slugs": [],
+    "logins": [],
+    "inn": "9723193209"
+  },
+  {
+    "original": "Tmall Россия",
+    "latin": "tmall russia",
+    "slugs": [],
+    "logins": [],
+    "inn": "9703215990"
+  },
+  {
+    "original": "Розетка",
+    "latin": "rozetka",
+    "slugs": [],
+    "logins": [],
+    "inn": "1650439407"
+  },
+  {
+    "original": "Плеер.ру",
+    "latin": "pleer.ru",
+    "slugs": [],
+    "logins": [],
+    "inn": "4027136253"
+  },
+  {
+    "original": "Сокол",
+    "latin": "sokol",
+    "slugs": [],
+    "logins": [],
+    "inn": "7712011206"
+  },
+  {
+    "original": "ProTech",
+    "latin": "protech",
+    "slugs": [],
+    "logins": [],
+    "inn": "7701748975"
+  },
+  {
+    "original": "1С-Интерес",
+    "latin": "1s-interes",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Unihertz.ru",
+    "latin": "unihertz.ru",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Комптех",
+    "latin": "kompteh",
+    "slugs": [],
+    "logins": [],
+    "inn": "7733791902"
+  },
+  {
+    "original": "Техпорт",
+    "latin": "tehport",
+    "slugs": [],
+    "logins": [],
+    "inn": "9705097157"
+  },
+  {
+    "original": "Kcentr",
+    "latin": "kcentr",
+    "slugs": [],
+    "logins": [],
+    "inn": "1833034172"
+  },
+  {
+    "original": "ВсеСмарт",
+    "latin": "vsesmart",
+    "slugs": [
+      "vsesmart"
+    ],
+    "logins": [],
+    "inn": "9718173849"
+  },
+  {
+    "original": "BIGgeek",
+    "latin": "biggeek",
+    "slugs": [
+      "biggeek"
+    ],
+    "logins": [
+      "@biggeekru"
+    ],
+    "inn": "9729310737"
+  },
+  {
+    "original": "Ситилинк",
+    "latin": "citilink",
+    "slugs": [],
+    "logins": [
+      "@citilink_official"
+    ],
+    "inn": "7718979307"
+  },
+  {
+    "original": "Teachbase",
+    "latin": "teachbase",
+    "slugs": [],
+    "logins": [],
+    "inn": "7724715856"
+  },
+  {
+    "original": "Берёзка",
+    "latin": "berezka",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Карусель",
+    "latin": "karusel",
+    "slugs": [
+      "karusel"
+    ],
+    "logins": [
+      "@karusel"
+    ],
+    "inn": "7728029110"
+  },
+  {
+    "original": "Интерторг",
+    "latin": "intertorg",
+    "slugs": [],
+    "logins": [],
+    "inn": "7724904677"
+  },
+  {
+    "original": "Пятница",
+    "latin": "friday",
+    "slugs": [
+      "friday"
+    ],
+    "logins": [
+      "@fridaytv"
+    ],
+    "inn": "7733357886"
+  },
+  {
+    "original": "ХлебСоль",
+    "latin": "hlebsol",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Самбери",
+    "latin": "samberi",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Монетка",
+    "latin": "monetka",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706430752"
+  },
+  {
+    "original": "Верный",
+    "latin": "vernyi",
+    "slugs": [
+      "vernyi"
+    ],
+    "logins": [],
+    "inn": "9726004259"
+  },
+  {
+    "original": "Мария-Ра",
+    "latin": "mariya-ra",
+    "slugs": [
+      "mariyara"
+    ],
+    "logins": [],
+    "inn": "2225021331"
+  },
+  {
+    "original": "Mercury Retail Group",
+    "latin": "mercury retail group",
+    "slugs": [
+      "mercuryretailgroup"
+    ],
+    "logins": [],
+    "inn": "9703127582"
+  },
+  {
+    "original": "ИТ-холдинг Т1",
+    "latin": "it-holding t1",
+    "slugs": [
+      "T1Holding"
+    ],
+    "logins": [
+      "@T1Holding"
+    ],
+    "inn": "7720484492"
+  },
+  {
+    "original": "МТС Web Services",
+    "latin": "mts web services",
+    "slugs": [
+      "mtswebservices"
+    ],
+    "logins": [],
+    "inn": "7707767501"
+  },
+  {
+    "original": "ИКС Холдинг",
+    "latin": "x holding",
+    "slugs": [
+      "xholding"
+    ],
+    "logins": [
+      "@xholding"
+    ],
+    "inn": "9701124836"
+  },
+  {
+    "original": "Группа компаний Ростелеком",
+    "latin": "gruppa kompanii rostelekom",
+    "slugs": [
+      "gruppakompaniirostelekom"
+    ],
+    "logins": [],
+    "inn": "5030065734"
+  },
+  {
+    "original": "Мегафон ИТ",
+    "latin": "megafon it",
+    "slugs": [],
+    "logins": [],
+    "inn": "7812014560"
+  },
+  {
+    "original": "Тинькофф",
+    "latin": "tinkoff",
+    "slugs": [
+      "tbank"
+    ],
+    "logins": [
+      "@tbank"
+    ],
+    "inn": "7743180892"
+  },
+  {
+    "original": "Luxoft Россия",
+    "latin": "luxoft russia",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "ЭР Телеком Холдинг",
+    "latin": "er telekom holding",
+    "slugs": [],
+    "logins": [],
+    "inn": "5902202276"
+  },
+  {
+    "original": "Рткомм.ру",
+    "latin": "rtkomm.ru",
+    "slugs": [],
+    "logins": [],
+    "inn": "7708126998"
+  },
+  {
+    "original": "Shop24",
+    "latin": "shop24",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Группа Плюс",
+    "latin": "gruppa plus",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Ланит",
+    "latin": "lanit",
+    "slugs": [],
+    "logins": [],
+    "inn": "7727004113"
+  },
+  {
+    "original": "Техносерв",
+    "latin": "tehnoserv",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705797740"
+  },
+  {
+    "original": "МодульБанк",
+    "latin": "modulbank",
+    "slugs": [
+      "modulbank"
+    ],
+    "logins": [
+      "@modulbank"
+    ],
+    "inn": "7707166518"
+  },
+  {
+    "original": "Группы компаний Softline",
+    "latin": "gruppykompaniisoftline",
+    "slugs": [
+      "softline"
+    ],
+    "logins": [
+      "@softline"
+    ],
+    "inn": "7736222125"
+  },
+  {
+    "original": "Астерос",
+    "latin": "asteros",
+    "slugs": [],
+    "logins": [],
+    "inn": "7721163646"
+  },
+  {
+    "original": "Солар",
+    "latin": "solar",
+    "slugs": [],
+    "logins": [],
+    "inn": "7722497610"
+  },
+  {
+    "original": "Агентство инноваций Москвы",
+    "latin": "agentstvo innovatsii moskvy",
+    "slugs": [],
+    "logins": [],
+    "inn": "7703770430"
+  },
+  {
+    "original": "Росгосстрах",
+    "latin": "rosgosstrah",
+    "slugs": [
+      "rosgosstrah"
+    ],
+    "logins": [
+      "@sk_rgs"
+    ],
+    "inn": "7707067683"
+  },
+  {
+    "original": "АльфаСтрахование",
+    "latin": "alfastrahovanie",
+    "slugs": [
+      "alfastrah"
+    ],
+    "logins": [
+      "@alfastrahru"
+    ],
+    "inn": "7713056834"
+  },
+  {
+    "original": "АльфаСтрахование-Жизнь",
+    "latin": "alfastrahovanie-zhizn",
+    "slugs": [],
+    "logins": [],
+    "inn": "7715228310"
+  },
+  {
+    "original": "Ингосстрах",
+    "latin": "ingosstrah",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705042179"
+  },
+  {
+    "original": "СберСтрахование",
+    "latin": "sberstrahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706810747"
+  },
+  {
+    "original": "Ренессанс Страхование",
+    "latin": "renessans strahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7725497022"
+  },
+  {
+    "original": "Страховая группа СОГАЗ",
+    "latin": "strahovaya gruppa sogaz",
+    "slugs": [],
+    "logins": [],
+    "inn": "7736035485"
+  },
+  {
+    "original": "Т-Страхование",
+    "latin": "t-strahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704082517"
+  },
+  {
+    "original": "Капитал МС",
+    "latin": "kapital ms",
+    "slugs": [],
+    "logins": [],
+    "inn": "7813171100"
+  },
+  {
+    "original": "СК \"Двадцать первый век\"",
+    "latin": "sk \"dvadtsat pervyi vek\"",
+    "slugs": [],
+    "logins": [],
+    "inn": "7817021522"
+  },
+  {
+    "original": "Зетта Страхование",
+    "latin": "zetta strahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702073683"
+  },
+  {
+    "original": "Сбербанк страхование жизни",
+    "latin": "sberbank strahovanie zhizni",
+    "slugs": [],
+    "logins": [],
+    "inn": "7744002123"
+  },
+  {
+    "original": "Объединенная страховая компания",
+    "latin": "obedinennaya strahovaya kompaniya",
+    "slugs": [],
+    "logins": [],
+    "inn": "6312013969"
+  },
+  {
+    "original": "Дефанс Страхование",
+    "latin": "defans strahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7714701780"
+  },
+  {
+    "original": "БКС Страхование жизни",
+    "latin": "bks strahovanie zhizni",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702427967"
+  },
+  {
+    "original": "Ренессанс Жизнь",
+    "latin": "renessans zhizn",
+    "slugs": [],
+    "logins": [],
+    "inn": "7725520440"
+  },
+  {
+    "original": "Медси",
+    "latin": "medsi",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710641442"
+  },
+  {
+    "original": "Мать и дитя",
+    "latin": "mat i ditya",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728282515"
+  },
+  {
+    "original": "Европейский медицинский центр",
+    "latin": "evropejskij meditsinskij tsentr",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710025517"
+  },
+  {
+    "original": "Медскан",
+    "latin": "medskan",
+    "slugs": [],
+    "logins": [],
+    "inn": "7725819008"
+  },
+  {
+    "original": "СМ-Клиника",
+    "latin": "sm-klinika",
+    "slugs": [],
+    "logins": [],
+    "inn": "7743613031"
+  },
+  {
+    "original": "МедИнвестГруп",
+    "latin": "medinvestgrup",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Ава-Петер",
+    "latin": "ava-peter",
+    "slugs": [],
+    "logins": [],
+    "inn": "7825052242"
+  },
+  {
+    "original": "СитиМед",
+    "latin": "sitimed",
+    "slugs": [],
+    "logins": [],
+    "inn": "7719703573"
+  },
+  {
+    "original": "MedSwiss",
+    "latin": "medswiss",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702534084"
+  },
+  {
+    "original": "Астра-Мед",
+    "latin": "astra-med",
+    "slugs": [],
+    "logins": [],
+    "inn": "7716982079"
+  },
+  {
+    "original": "Синергия",
+    "latin": "sinergiya",
+    "slugs": [],
+    "logins": [],
+    "inn": "7729152149"
+  },
+  {
+    "original": "Будь здоров",
+    "latin": "bud zdorov",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704544391"
+  },
+  {
+    "original": "Национальная медицинская сеть",
+    "latin": "natsionalnaya meditsinskaya set",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Skyeng",
+    "latin": "skyeng",
+    "slugs": [],
+    "logins": [],
+    "inn": "9709022748"
+  },
+  {
+    "original": "GeekBrains",
+    "latin": "geekbrains",
+    "slugs": [],
+    "logins": [],
+    "inn": "7726381870"
+  },
+  {
+    "original": "ЕГЭland",
+    "latin": "egeland",
+    "slugs": [],
+    "logins": [],
+    "inn": "3808272113"
+  },
+  {
+    "original": "Лектариум",
+    "latin": "lektarium",
+    "slugs": [],
+    "logins": [],
+    "inn": "9702033853"
+  },
+  {
+    "original": "Skysmart",
+    "latin": "skysmart",
+    "slugs": [],
+    "logins": [],
+    "inn": "9709022748"
+  },
+  {
+    "original": "BelkaCar",
+    "latin": "belkacar",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "СитиМобил Драйв",
+    "latin": "sitimobil drajv",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704314221"
+  },
+  {
+    "original": "Rentmee",
+    "latin": "rentmee",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "МатрешCar",
+    "latin": "matreshcar",
+    "slugs": [],
+    "logins": [],
+    "inn": "9715308840"
+  },
+  {
+    "original": "EasyRide",
+    "latin": "easyride",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Lifcar",
+    "latin": "lifcar",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Wildberries Доставка",
+    "latin": "wildberries dostavka",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Ozon.Доставка",
+    "latin": "ozon.dostavka",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "VkusVill Express",
+    "latin": "vkusvill express",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Пятёрочка доставка",
+    "latin": "pyaterochka dostavka",
+    "slugs": [],
+    "logins": [],
+    "inn": "7825706086"
+  },
+  {
+    "original": "Вкусвилл доставка",
+    "latin": "vkusvill dostavka",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Ситимобил Доставка",
+    "latin": "sitimobil dostavka",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Л-Пост",
+    "latin": "l-post",
+    "slugs": [],
+    "logins": [],
+    "inn": "5040167090"
+  },
+  {
+    "original": "Мос курьер",
+    "latin": "mos kurer",
+    "slugs": [],
+    "logins": [],
+    "inn": "7725315106"
+  },
+  {
+    "original": "METRO C&C",
+    "latin": "metro c&c",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704218694"
+  },
+  {
+    "original": "Car5",
+    "latin": "car5",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Федеральная налоговая служба",
+    "latin": "federalnaya nalogovaya sluzhba",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707329152"
+  },
+  {
+    "original": "Аппарат Президента Российской Федерации",
+    "latin": "apparat prezidenta rossijskoi federatsii",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710023340"
+  },
+  {
+    "original": "Министерство здравоохранения РФ",
+    "latin": "ministerstvo zdravoohraneniya rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707778246"
+  },
+  {
+    "original": "Министерство экономического развития РФ",
+    "latin": "ministerstvo ekonomicheskogo razvitiya rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710349494"
+  },
+  {
+    "original": "Пенсионный фонд России",
+    "latin": "pensionnyj fond rossii",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706016118"
+  },
+  {
+    "original": "Министерство просвещения РФ",
+    "latin": "ministerstvo prosvescheniya rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707418081"
+  },
+  {
+    "original": "Федеральная антимонопольная служба",
+    "latin": "federalnaya antimonopolnaya sluzhba",
+    "slugs": [],
+    "logins": [],
+    "inn": "7703516539"
+  },
+  {
+    "original": "Министерство транспорта РФ",
+    "latin": "ministerstvo transporta rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702361427"
+  },
+  {
+    "original": "Министерство образования и науки РФ",
+    "latin": "ministerstvo obrazovaniya i nauki rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "9710062939"
+  },
+  {
+    "original": "Федеральная таможенная служба",
+    "latin": "federal'naya tamozhennaya sluzhba",
+    "slugs": [],
+    "logins": [],
+    "inn": "7730176610"
+  },
+  {
+    "original": "Росавтодор",
+    "latin": "rosavtodor",
+    "slugs": [],
+    "logins": [],
+    "inn": "7717509757"
+  },
+  {
+    "original": "Министерство цифрового развития, связи и массовых коммуникаций РФ",
+    "latin": "ministerstvo tsifrovogo razvitiya, svyazi i massovyh kommunikatsij rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710474375"
+  },
+  {
+    "original": "Министерство культуры РФ",
+    "latin": "ministerstvo kultury rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705851331"
+  },
+  {
+    "original": "Министерство финансов РФ",
+    "latin": "ministerstvo finansov rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710168360"
+  },
+  {
+    "original": "Министерство обороны РФ",
+    "latin": "ministerstvo oborony rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704252261"
+  },
+  {
+    "original": "Министерство внутренних дел РФ",
+    "latin": "ministerstvo vnutrennih del rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706074737"
+  },
+  {
+    "original": "Федеральная служба безопасности",
+    "latin": "federalnaya sluzhba bezopasnosti",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702232171"
+  },
+  {
+    "original": "Федеральная служба исполнения наказаний",
+    "latin": "federalnaya sluzhba ispolneniya nakazanij",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706562710"
+  },
+  {
+    "original": "Служба внешней разведки РФ",
+    "latin": "sluzhba vneshnej razvedki rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728302546"
+  },
+  {
+    "original": "Федеральная служба охраны",
+    "latin": "federalnaya sluzhba ohrany",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704055094"
+  },
+  {
+    "original": "Федеральная служба по надзору в сфере здравоохранения",
+    "latin": "federalnaya sluzhba po nadzoru v sfere zdravoohraneniya",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710537160"
+  },
+  {
+    "original": "Федеральное агентство по делам молодежи",
+    "latin": "federalnoe agentstvo po delam molodezhi",
+    "slugs": [],
+    "logins": [],
+    "inn": "7703672351"
+  },
+  {
+    "original": "Федеральное агентство по туризму",
+    "latin": "federalnoe agentstvo po turizmu",
+    "slugs": [],
+    "logins": [],
+    "inn": "7708550300"
+  },
+  {
+    "original": "Росреестр",
+    "latin": "rosreestr",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706560536"
+  },
+  {
+    "original": "Государственная дума РФ",
+    "latin": "gosudarstvennaya duma rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707210781"
+  },
+  {
+    "original": "Совет Федерации РФ",
+    "latin": "sovet federatsii rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707125455"
+  },
+  {
+    "original": "Центральный банк России",
+    "latin": "tsentralnyi bank rossii",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702235133"
+  },
+  {
+    "original": "Росгидромет",
+    "latin": "rosgidromet",
+    "slugs": [],
+    "logins": [],
+    "inn": "7703092752"
+  },
+  {
+    "original": "Федеральное агентство лесного хозяйства",
+    "latin": "federalnoe agentstvo lesnogo hozyajstva",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705598840"
+  },
+  {
+    "original": "DHL",
+    "latin": "dhl",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707033437"
+  },
+  {
+    "original": "UPS",
+    "latin": "ups",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "РТС",
+    "latin": "rts",
+    "slugs": [],
+    "logins": [],
+    "inn": "7719531437"
+  },
+  {
+    "original": "КСЭ",
+    "latin": "kse",
+    "slugs": [],
+    "logins": [],
+    "inn": "7723720638"
+  },
+  {
+    "original": "МТС",
+    "latin": "mts",
+    "slugs": [],
+    "logins": [],
+    "inn": "7709356049"
+  },
+  {
+    "original": "ВТБ",
+    "latin": "vtb",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702070139"
+  },
+  {
+    "original": "ГРЧЦ",
+    "latin": "grchts",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706228218"
+  },
+  {
+    "original": "1С",
+    "latin": "1s",
+    "slugs": [],
+    "logins": [],
+    "inn": "7714017115"
+  },
+  {
+    "original": "G-Core Labs",
+    "latin": "g-core labs",
+    "slugs": [],
+    "logins": [],
+    "inn": "7701349057"
+  },
+  {
+    "original": "АО «Концерн Радиоэлектронные Технологии»",
+    "latin": "ao «kontsern radioelektronnye tehnologii»",
+    "slugs": [],
+    "logins": [],
+    "inn": "7451002500"
+  },
+  {
+    "original": "ВСК",
+    "latin": "vsk",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710026574"
+  },
+  {
+    "original": "ЛУЧИ",
+    "latin": "luchi",
+    "slugs": [],
+    "logins": [],
+    "inn": "2722015673"
+  },
+  {
+    "original": "Пари",
+    "latin": "pari",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704041020"
+  },
+  {
+    "original": "К+31",
+    "latin": "k+31",
+    "slugs": [],
+    "logins": [],
+    "inn": "7729674716"
+  },
+  {
+    "original": "DNS",
+    "latin": "dns",
+    "slugs": [],
+    "logins": [],
+    "inn": "2540167061"
+  },
+  {
+    "original": "VK Tech",
+    "latin": "vk tech",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "IBS",
+    "latin": "ibs",
+    "slugs": [],
+    "logins": [],
+    "inn": "7713127154"
+  },
+  {
+    "original": "Городская клиническая больница №31",
+    "latin": "gorodskaya klinicheskaya bolnitsa №31",
+    "slugs": [],
+    "logins": [],
+    "inn": "7729123204"
+  },
+  {
+    "original": "Первомайский клинический госпиталь",
+    "latin": "pervomajskij klinicheskij gospital'",
+    "slugs": [],
+    "logins": [],
+    "inn": "5036013066"
+  },
+  {
+    "original": "Филиал Медси в Сочи",
+    "latin": "filial medsi v sochi",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710641442"
+  },
+  {
+    "original": "Клиника МЕДСИ в Санкт-Петербурге",
+    "latin": "klinika medsi v sankt-peterburge",
+    "slugs": [],
+    "logins": [],
+    "inn": "7826117076"
+  },
+  {
+    "original": "Исследовательский институт Склифосовского",
+    "latin": "issledovatelskii institut sklifosovskogo",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702036321"
+  },
+  {
+    "original": "Московский клинический научный центр",
+    "latin": "moskovskii klinicheskii nauchnyi tsentr",
+    "slugs": [],
+    "logins": [],
+    "inn": "7720093523"
+  },
+  {
+    "original": "Областная клиническая больница имени В.И. Кулакова",
+    "latin": "oblastnaya klinicheskaya bolnitsa imeni v.i. kulakova",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728094832"
+  },
+  {
+    "original": "Медицинский институт им. Сергея Березина",
+    "latin": "meditsinskij institut im. sergeya berezina",
+    "slugs": [],
+    "logins": [],
+    "inn": "7802290931"
+  },
+  {
+    "original": "НМИЦ онкологии им. Н.Н. Блохина",
+    "latin": "nmits onkologii im. n.n. blohina",
+    "slugs": [],
+    "logins": [],
+    "inn": "7724075162"
+  },
+  {
+    "original": "Группа компаний Яндекс",
+    "latin": "gruppa kompanii yandex",
+    "slugs": [],
+    "logins": [],
+    "inn": "7736207543"
+  },
+  {
+    "original": "Группа компаний Сбер",
+    "latin": "gruppa kompanii sber",
+    "slugs": [],
+    "logins": [],
+    "inn": "7736632467"
+  },
+  {
+    "original": "Детский мир",
+    "latin": "detskii mir",
+    "slugs": [],
+    "logins": [],
+    "inn": "9729777779"
+  },
+  {
+    "original": "Спортмастер",
+    "latin": "sportmaster",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728551528"
+  },
+  {
+    "original": "Holodilnik.ru",
+    "latin": "holodilnik.ru",
+    "slugs": [],
+    "logins": [],
+    "inn": "7733510051"
+  },
+  {
+    "original": "Яндекс.Доставка",
+    "latin": "yandex.dostavka",
+    "slugs": [],
+    "logins": [],
+    "inn": "7716760301"
+  },
+  {
+    "original": "Яндекс.Еда",
+    "latin": "yandex.eda",
+    "slugs": [],
+    "logins": [],
+    "inn": "9705114405"
+  },
+  {
+    "original": "Яндекс.Такси",
+    "latin": "yandex.taxi",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704340310"
+  },
+  {
+    "original": "Почта России",
+    "latin": "pochta rossii",
+    "slugs": [],
+    "logins": [],
+    "inn": "7724490000"
+  },
+  {
+    "original": "Достависта",
+    "latin": "dostavista",
+    "slugs": [],
+    "logins": [],
+    "inn": "9724172353"
+  },
+  {
+    "original": "Boxberry",
+    "latin": "boxberry",
+    "slugs": [],
+    "logins": [],
+    "inn": "6685157931"
+  },
+  {
+    "original": "Грузовичкоф",
+    "latin": "gruzovichkof",
+    "slugs": [],
+    "logins": [],
+    "inn": "3917050544"
+  },
+  {
+    "original": "Деловые линии",
+    "latin": "delovye linii",
+    "slugs": [],
+    "logins": [],
+    "inn": "7826156685"
+  },
+  {
+    "original": "Pony Express",
+    "latin": "pony express",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728142525"
+  },
+  {
+    "original": "Алгоритм",
+    "latin": "algoritm",
+    "slugs": [],
+    "logins": [],
+    "inn": "7751259779"
+  },
+  {
+    "original": "Ситимобил",
+    "latin": "sitimobil",
+    "slugs": [],
+    "logins": [],
+    "inn": "7805688897"
+  },
+  {
+    "original": "Делимобиль",
+    "latin": "delimobil",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Перекресток",
+    "latin": "perekrestok",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728029110"
+  },
+  {
+    "original": "Светофор",
+    "latin": "svetofor",
+    "slugs": [],
+    "logins": [],
+    "inn": "7714953273"
+  },
+  {
+    "original": "Гиперглобус",
+    "latin": "giperglobus",
+    "slugs": [],
+    "logins": [],
+    "inn": "7743543761"
+  },
+  {
+    "original": "Командор",
+    "latin": "komandor",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702433181"
+  },
+  {
+    "original": "Алгоритмика",
+    "latin": "algoritmika",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704386240"
+  },
+  {
+    "original": "Eduson Academy",
+    "latin": "eduson academy",
+    "slugs": [],
+    "logins": [],
+    "inn": "7729779476"
+  },
+  {
+    "original": "Учи.Дома",
+    "latin": "uchi.doma",
+    "slugs": [],
+    "logins": [],
+    "inn": "9704034757"
+  },
+  {
+    "original": "Lingualeo",
+    "latin": "lingualeo",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710749260"
+  },
+  {
+    "original": "TutorPlace",
+    "latin": "tutorplace",
+    "slugs": [],
+    "logins": [],
+    "inn": "7806606223"
+  },
+  {
+    "original": "Зерокодер",
+    "latin": "zerokoder",
+    "slugs": [],
+    "logins": [],
+    "inn": "9715401631"
+  },
+  {
+    "original": "Инфоурок",
+    "latin": "infourok",
+    "slugs": [],
+    "logins": [],
+    "inn": "6732064123"
+  },
+  {
+    "original": "Точка знаний",
+    "latin": "tochka znanij",
+    "slugs": [],
+    "logins": [],
+    "inn": "2311347344"
+  },
+  {
+    "original": "100балльный репетитор",
+    "latin": "100ballnyj repetitor",
+    "slugs": [],
+    "logins": [],
+    "inn": "9721218842"
+  },
+  {
+    "original": "Нетология",
+    "latin": "netologiya",
+    "slugs": [],
+    "logins": [],
+    "inn": "7726464125"
+  },
+  {
+    "original": "Foxford",
+    "latin": "foxford",
+    "slugs": [],
+    "logins": [],
+    "inn": "7726464100"
+  },
+  {
+    "original": "Skillbox",
+    "latin": "skillbox",
+    "slugs": [],
+    "logins": [],
+    "inn": "9701078611"
+  },
+  {
+    "original": "Энергогарант",
+    "latin": "energogarant",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705041231"
+  },
+  {
+    "original": "Росгосстрах Жизнь",
+    "latin": "rosgosstrah zhizn",
+    "slugs": [],
+    "logins": [],
+    "inn": "7743504307"
+  },
+  {
+    "original": "Ингосстрах-Жизнь",
+    "latin": "ingosstrah-zhizn",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702501628"
+  },
+  {
+    "original": "СОГАЗ-Мед",
+    "latin": "sogaz-med",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728170427"
+  },
+  {
+    "original": "Югория",
+    "latin": "jugoriya",
+    "slugs": [],
+    "logins": [],
+    "inn": "8601023568"
+  },
+  {
+    "original": "Согласие",
+    "latin": "soglasie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7706196090"
+  },
+  {
+    "original": "Абсолют Страхование",
+    "latin": "absolut strahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7728178835"
+  },
+  {
+    "original": "Совкомбанк страхование",
+    "latin": "sovkombank strahovanie",
+    "slugs": [],
+    "logins": [],
+    "inn": "7812016906"
+  },
+  {
+    "original": "РЕСО-Гарантия",
+    "latin": "reso-garantiya",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710045520"
+  },
+  {
+    "original": "КРОК Инкорпорейтед",
+    "latin": "krok inkorporejted",
+    "slugs": [],
+    "logins": [],
+    "inn": "7701004101"
+  },
+  {
+    "original": "Группа компаний Рексофт",
+    "latin": "gruppa kompanii reksoft",
+    "slugs": [],
+    "logins": [],
+    "inn": "7802602475"
+  },
+  {
+    "original": "Лаборатория Касперского",
+    "latin": "laboratoriya kasperskogo",
+    "slugs": [],
+    "logins": [],
+    "inn": "7713140469"
+  },
+  {
+    "original": "Роскосмос",
+    "latin": "roskosmos",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702388027"
+  },
+  {
+    "original": "Копейка",
+    "latin": "kopeika",
+    "slugs": [],
+    "logins": [],
+    "inn": "7715196234"
+  },
+  {
+    "original": "Батон",
+    "latin": "baton",
+    "slugs": [],
+    "logins": [],
+    "inn": "9731139156"
+  },
+  {
+    "original": "Красный Яр",
+    "latin": "krasnyi yar",
+    "slugs": [],
+    "logins": [],
+    "inn": "2464231675"
+  },
+  {
+    "original": "Магнолия",
+    "latin": "magnoliya",
+    "slugs": [],
+    "logins": [],
+    "inn": "9704211406"
+  },
+  {
+    "original": "Зельгрос",
+    "latin": "zelgros",
+    "slugs": [],
+    "logins": [],
+    "inn": "5050058510"
+  },
+  {
+    "original": "Letu.ru",
+    "latin": "letu.ru",
+    "slugs": [],
+    "logins": [],
+    "inn": "7729265128"
+  },
+  {
+    "original": "Hoff",
+    "latin": "hoff",
+    "slugs": [],
+    "logins": [],
+    "inn": "7709770002"
+  },
+  {
+    "original": "5Post",
+    "latin": "5post",
+    "slugs": [],
+    "logins": [],
+    "inn": "7722461620"
+  },
+  {
+    "original": "Купер",
+    "latin": "kuper",
+    "slugs": [],
+    "logins": [],
+    "inn": "9724114714"
+  },
+  {
+    "original": "ТаксовичкоФ",
+    "latin": "taksovichkof",
+    "slugs": [],
+    "logins": [],
+    "inn": "7802519724"
+  },
+  {
+    "original": "Gett",
+    "latin": "gett",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Максим",
+    "latin": "maksim",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "InDriver",
+    "latin": "indriver",
+    "slugs": [],
+    "logins": [],
+    "inn": "9731066109"
+  },
+  {
+    "original": "Везёт",
+    "latin": "vezet",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "TapTaxi",
+    "latin": "taptaxi",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Такси 027",
+    "latin": "taxi 027",
+    "slugs": [],
+    "logins": [],
+    "inn": "9715412778"
+  },
+  {
+    "original": "Global Taxi",
+    "latin": "global taxi",
+    "slugs": [],
+    "logins": [],
+    "inn": "6678142691"
+  },
+  {
+    "original": "Слата",
+    "latin": "slata",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "ОГО!",
+    "latin": "ogo!",
+    "slugs": [],
+    "logins": [],
+    "inn": "7704566420"
+  },
+  {
+    "original": "Pult.ru",
+    "latin": "pult.ru",
+    "slugs": [],
+    "logins": [],
+    "inn": "7705905548"
+  },
+  {
+    "original": "OLDI",
+    "latin": "oldi",
+    "slugs": [],
+    "logins": [],
+    "inn": "7719044994"
+  },
+  {
+    "original": "Модус",
+    "latin": "modus",
+    "slugs": [],
+    "logins": [],
+    "inn": "7726691417"
+  },
+  {
+    "original": "E96",
+    "latin": "e96",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "Банк ДОМ.РФ",
+    "latin": "bank dom.rf",
+    "slugs": [],
+    "logins": [],
+    "inn": "7725038124"
+  },
+  {
+    "original": "Т-Банк",
+    "latin": "t-bank",
+    "slugs": [],
+    "logins": [],
+    "inn": "7710140679"
+  },
+  {
+    "original": "ФГУП «Космическая связь»",
+    "latin": "fgup «kosmicheskaya svyaz'»",
+    "slugs": [],
+    "logins": [],
+    "inn": "7725027605"
+  },
+  {
+    "original": "ЦУМ",
+    "latin": "tsum",
+    "slugs": [],
+    "logins": [],
+    "inn": "7707073366"
+  },
+  {
+    "original": "СДЭК",
+    "latin": "sdek",
+    "slugs": [],
+    "logins": [],
+    "inn": "7722327689"
+  },
+  {
+    "original": "Клиника семейной медицины «Медэкспресс»",
+    "latin": "klinika semeinoj meditsiny «medekspress»",
+    "slugs": [],
+    "logins": [],
+    "inn": "7702157622"
+  },
+  {
+    "original": "Поликлиника №197",
+    "latin": "poliklinika №197",
+    "slugs": [],
+    "logins": [],
+    "inn": ""
+  },
+  {
+    "original": "ГК «РЖД Медицина»",
+    "latin": "gk «rzhd meditsina»",
+    "slugs": [],
+    "logins": [],
+    "inn": "7708379090"
+  },
+  {
+    "original": "Медицинская компания «Медицинский кластер»",
+    "latin": "meditsinskaya kompaniya «meditsinskij klaster»",
+    "slugs": [],
+    "logins": [],
+    "inn": "7751188694"
+  },
+  {
+    "original": "Dalli",
+    "latin": "dalli",
+    "slugs": [],
+    "logins": [],
+    "inn": "7736662574"
+  },
+  {
+    "original": "О’КЕЙ",
+    "latin": "o’kej",
+    "slugs": [],
+    "logins": [],
+    "inn": "7826087713"
+  },
+  {
+    "original": "Ашан",
+    "latin": "ashan",
+    "slugs": [],
+    "logins": [],
+    "inn": "7703270067"
+  },
+  {
+    "original": "Spar",
+    "latin": "spar",
+    "slugs": [],
+    "logins": [],
+    "inn": "9729294725"
+  },
+  {
+    "original": "Т-Моб",
+    "latin": "t-mob",
+    "slugs": [],
+    "logins": [],
+    "inn": "7743200179"
+  },
+  {
+    "original": "К-Телеком",
+    "latin": "k-telekom",
+    "slugs": [],
+    "logins": [],
+    "inn": "2308210371"
+  },
+  {
+    "original": "Комкор",
+    "latin": "komkor",
+    "slugs": [],
+    "logins": [],
+    "inn": "7717020170"
+  },
+  {
+    "original": "Обит",
+    "latin": "obit",
+    "slugs": [],
+    "logins": [],
+    "inn": "7810204213"
+  },
+  {
+    "original": "OCS",
+    "latin": "ocs",
+    "slugs": [],
+    "logins": [],
+    "inn": "7701341820"
+  },
+  {
+    "original": "НПО «РусбИТех»",
+    "latin": "npo «rusbiteh»",
+    "slugs": [],
+    "logins": [],
+    "inn": "7726604816"
+  }
+]
