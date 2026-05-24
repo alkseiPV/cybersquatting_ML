@@ -1,8 +1,6 @@
 """
-Веб-интерфейс проверки squatting.
+Веб-интерфейс .
 
-Запуск:
-    streamlit run app.py
 """
 from __future__ import annotations
 
